@@ -2,6 +2,9 @@ using UnityEngine;
 
 public class Slot : MonoBehaviour
 {
+    public int Points = 10;
+    
+    
     public void OnTriggerEnter2D(Collider2D other)
     {
         if (other.CompareTag("Ball"))
@@ -12,6 +15,11 @@ public class Slot : MonoBehaviour
 
     private void OnBallEntered(Collider2D other)
     {
-        print("ball");
+        ScorePoints();
+    }
+
+    private void ScorePoints()
+    {
+        Scorekeeper.Add(Points);
     }
 }
