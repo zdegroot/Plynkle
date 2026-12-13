@@ -2187,6 +2187,10 @@ PrefabInstance:
       propertyPath: Points
       value: 50
       objectReference: {fileID: 0}
+    - target: {fileID: 6283369891683631340, guid: 31bc6bc87a213214e807f176ec8f6d72, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 8230935255244947161, guid: 31bc6bc87a213214e807f176ec8f6d72, type: 3}
       propertyPath: m_Name
       value: SlotCollider4
@@ -3903,6 +3907,10 @@ PrefabInstance:
       propertyPath: Points
       value: 20
       objectReference: {fileID: 0}
+    - target: {fileID: 6283369891683631340, guid: 31bc6bc87a213214e807f176ec8f6d72, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 8230935255244947161, guid: 31bc6bc87a213214e807f176ec8f6d72, type: 3}
       propertyPath: m_Name
       value: SlotCollider5
@@ -4699,6 +4707,10 @@ PrefabInstance:
       propertyPath: Points
       value: 50
       objectReference: {fileID: 0}
+    - target: {fileID: 6283369891683631340, guid: 31bc6bc87a213214e807f176ec8f6d72, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 8230935255244947161, guid: 31bc6bc87a213214e807f176ec8f6d72, type: 3}
       propertyPath: m_Name
       value: SlotCollider3
@@ -4769,6 +4781,10 @@ PrefabInstance:
       propertyPath: Points
       value: 20
       objectReference: {fileID: 0}
+    - target: {fileID: 6283369891683631340, guid: 31bc6bc87a213214e807f176ec8f6d72, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 8230935255244947161, guid: 31bc6bc87a213214e807f176ec8f6d72, type: 3}
       propertyPath: m_Name
       value: SlotCollider2
@@ -4830,6 +4846,10 @@ PrefabInstance:
       propertyPath: UI
       value: 
       objectReference: {fileID: 995717378}
+    - target: {fileID: 6283369891683631340, guid: 31bc6bc87a213214e807f176ec8f6d72, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 8230935255244947161, guid: 31bc6bc87a213214e807f176ec8f6d72, type: 3}
       propertyPath: m_Name
       value: SlotCollider6
@@ -5421,6 +5441,10 @@ PrefabInstance:
       propertyPath: UI
       value: 
       objectReference: {fileID: 995717378}
+    - target: {fileID: 6283369891683631340, guid: 31bc6bc87a213214e807f176ec8f6d72, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 8230935255244947161, guid: 31bc6bc87a213214e807f176ec8f6d72, type: 3}
       propertyPath: m_Name
       value: SlotCollider1
