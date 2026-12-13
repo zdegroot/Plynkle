@@ -7,7 +7,6 @@ public static class Scorekeeper
     public static void Add(int amount)
     {
         score = score + amount;
-        MonoBehaviour.print(score);
     }
 
     public static int GetScore()

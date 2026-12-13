@@ -2,18 +2,17 @@ using UnityEngine;
 
 public class Game : MonoBehaviour
 {
-    public CanvasGroup CanvasGroup;
     private static bool isGameStarted = false;
+    public UI UI;
     
     void Start()
     {
-        CanvasGroupDisplayer.Show(CanvasGroup);
-        
+        UI.ShowStartScreen();
     }
 
     public void OnStartButtonClicked()
     {
-        CanvasGroupDisplayer.Hide(CanvasGroup);
+        UI.HideStartScreen();
         isGameStarted = true;
     }
 
