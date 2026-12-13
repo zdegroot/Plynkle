@@ -5,6 +5,9 @@ public class MouseFacer : MonoBehaviour
 {
     void Update()
     {
+        if (Mouse.current == null)
+            return;
+        
         float angle = GetAngle();
 
         angle = ConstrainAngle(angle);

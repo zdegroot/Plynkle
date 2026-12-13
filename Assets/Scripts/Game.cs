@@ -4,7 +4,7 @@ public class Game : MonoBehaviour
 {
     public CanvasGroup CanvasGroup;
     private static bool isGameStarted = false;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    
     void Start()
     {
         CanvasGroupDisplayer.Show(CanvasGroup);
@@ -20,5 +20,10 @@ public class Game : MonoBehaviour
     public static bool IsGameStarted()
     {
         return isGameStarted;
+    }
+
+    public static bool IsGameNotStarted()
+    {
+        return !isGameStarted;
     }
 }
