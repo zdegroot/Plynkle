@@ -2028,6 +2028,8 @@ GameObject:
   - component: {fileID: 874022336}
   - component: {fileID: 874022335}
   - component: {fileID: 874022334}
+  - component: {fileID: 874022338}
+  - component: {fileID: 874022337}
   m_Layer: 0
   m_Name: Gun
   m_TagString: Untagged
@@ -2121,8 +2123,36 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1149090508}
+  - {fileID: 1655951124}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &874022337
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 874022333}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc2c6811c0ccc19469ddeb5c5bec65b8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Launcher
+  ProjectilePrefab: {fileID: 3464967632283732632, guid: caeccab9fcb006c4aab082abb799ad94, type: 3}
+  ProjectileSpawnPoint: {fileID: 1655951124}
+--- !u!114 &874022338
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 874022333}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88088647df51932419e82a4463e2e254, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MouseLauncher
+  Launcher: {fileID: 874022337}
 --- !u!1001 &934623980
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3779,6 +3809,37 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7285455703287266001, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
   m_PrefabInstance: {fileID: 1650994767}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1655951123
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1655951124}
+  m_Layer: 0
+  m_Name: GunExit
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1655951124
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1655951123}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -2.33, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 874022336}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1779371812
 PrefabInstance:
   m_ObjectHideFlags: 0
