@@ -794,6 +794,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 539514590}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue
@@ -856,6 +860,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1018463097}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (2)
@@ -910,6 +918,152 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7285455703287266001, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
   m_PrefabInstance: {fileID: 264313639}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &312912970
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 312912973}
+  - component: {fileID: 312912972}
+  - component: {fileID: 312912971}
+  m_Layer: 0
+  m_Name: Sounds
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!82 &312912971
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 312912970}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 0.189
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &312912972
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 312912970}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3a63b095cb14a246b7f12883f5d3b47, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Sounds
+  CannonClip: {fileID: 8300000, guid: 67ac0d2156485114b89627ba948191a0, type: 3}
+  PegDestoryClip: {fileID: 8300000, guid: b35ca1f3f8652b84cbefe348951163af, type: 3}
+  PegHitClip: {fileID: 8300000, guid: 0d88db90a1e0d3b4582e09cc3a5e74a6, type: 3}
+  FireworksClip: {fileID: 8300000, guid: 4b3423aacf5a5d64cb1a18496f6a827c, type: 3}
+--- !u!4 &312912973
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 312912970}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.43164, y: -0.91903, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &342303302
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -918,6 +1072,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 539514590}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (4)
@@ -985,6 +1143,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 539514590}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (7)
@@ -1317,6 +1479,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2011449727}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (9)
@@ -1379,6 +1545,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 539514590}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (1)
@@ -1596,6 +1766,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 539514590}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (3)
@@ -1658,6 +1832,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2011449727}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (1)
@@ -1725,6 +1903,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1018463097}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (5)
@@ -1787,6 +1969,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1018463097}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (8)
@@ -2018,6 +2204,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2011449727}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (4)
@@ -2085,6 +2275,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1018463097}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (7)
@@ -2147,6 +2341,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1018463097}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (1)
@@ -2337,6 +2535,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MouseLauncher
   Launcher: {fileID: 874022337}
+  Sounds: {fileID: 312912972}
 --- !u!4 &903243865 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3263553248650294707, guid: 31bc6bc87a213214e807f176ec8f6d72, type: 3}
@@ -2442,6 +2641,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 539514590}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (2)
@@ -2504,6 +2707,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1018463097}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (9)
@@ -2653,6 +2860,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2011449727}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (2)
@@ -2807,6 +3018,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1018463097}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue
@@ -2869,6 +3084,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2011449727}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (8)
@@ -2988,6 +3207,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1018463097}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (6)
@@ -3403,6 +3626,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2011449727}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (6)
@@ -3465,6 +3692,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 539514590}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (9)
@@ -3689,6 +3920,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2011449727}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (7)
@@ -3751,6 +3986,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2011449727}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (5)
@@ -3813,6 +4052,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 539514590}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (8)
@@ -4160,6 +4403,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2011449727}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (3)
@@ -4222,6 +4469,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1018463097}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (3)
@@ -4780,6 +5031,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 539514590}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (6)
@@ -4990,6 +5245,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1018463097}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (4)
@@ -5052,6 +5311,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 539514590}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue (5)
@@ -5175,6 +5438,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2011449727}
     m_Modifications:
+    - target: {fileID: -3632136626981602231, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
+      propertyPath: Sounds
+      value: 
+      objectReference: {fileID: 312912972}
     - target: {fileID: 4640034462201090638, guid: 1f235e15fd767044888703f8a9a4b7ad, type: 3}
       propertyPath: m_Name
       value: PegBlue
@@ -5302,3 +5569,4 @@ SceneRoots:
   - {fileID: 874022336}
   - {fileID: 593611307}
   - {fileID: 995717379}
+  - {fileID: 312912973}

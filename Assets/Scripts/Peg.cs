@@ -8,6 +8,7 @@ public class Peg : MonoBehaviour
     public List<Sprite> Sprites;
     
     private SpriteRenderer spriteRenderer;
+    public Sounds Sounds;
 
     private int currentSpriteNumber = 0;
 
@@ -29,10 +30,12 @@ public class Peg : MonoBehaviour
     {
         if (NoMoreSprites())
         {
+            Sounds.PlayPegDestroySound();
             Destroy(gameObject);
         }
         else
         {
+            Sounds.PlayPegHitSound();
             ShowNextSprite();
         }
     }
