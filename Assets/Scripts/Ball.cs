@@ -4,10 +4,12 @@ public class Ball : MonoBehaviour
 {
     public AudioClip PegHitClip;
     private AudioSource audioSource;
+    private static bool isBallInPlay;
     
     public void Awake()
     {
         audioSource = GetComponent<AudioSource>();
+        isBallInPlay = true;
     }
 
     public void OnCollisionEnter2D(Collision2D other)
@@ -26,5 +28,15 @@ public class Ball : MonoBehaviour
         {
             Destroy(gameObject);
         }
+    }
+
+    public static bool IsBallInPLay()
+    {
+        return isBallInPlay;
+    }
+
+    public void OnDestroy()
+    {
+        isBallInPlay = false;
     }
 }
