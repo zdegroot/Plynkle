@@ -1,2 +1,14 @@
 fileFormatVersion: 2
 guid: b85914740ecfbd64caac636e8f596706
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - BlueSprite: {fileID: -999456493432104195, guid: 7dca22b1d057c5a42a6efddef79c7af6, type: 3}
+  - RedSprite: {fileID: 21300000, guid: d4463f873b10d34469821d0d5263740e, type: 3}
+  - GreenSprite: {fileID: 21300000, guid: 4d409de6ab5309046bbbd41e8c4ebd5d, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
