@@ -9,6 +9,7 @@ public class Peg : MonoBehaviour
     
     private SpriteRenderer spriteRenderer;
     public Sounds Sounds;
+    public GameObject RingParticlePrefab;
 
     private int currentSpriteNumber = 0;
 
@@ -37,7 +38,13 @@ public class Peg : MonoBehaviour
         {
             Sounds.PlayPegHitSound();
             ShowNextSprite();
+            SpawnRingParticle();
         }
+    }
+
+    private void SpawnRingParticle()
+    {
+        Instantiate(RingParticlePrefab, transform.position, Quaternion.identity);
     }
 
     private void ShowNextSprite()
